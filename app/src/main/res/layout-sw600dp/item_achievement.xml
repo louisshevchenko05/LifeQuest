@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:padding="16dp"
+    android:background="@drawable/bg_fantasy_panel_premium">
+
+    <!-- ACHIEVEMENT SYMBOL -->
+
+    <TextView
+        android:id="@+id/textAchievementSymbol"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:background="@drawable/bg_hero_portrait"
+        android:gravity="center"
+        android:textSize="48sp" />
+
+    <!-- ACHIEVEMENT NAME -->
+
+    <TextView
+        android:id="@+id/textAchievementName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:minHeight="44dp"
+        android:gravity="center"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="@color/primary_gold" />
+
+    <!-- ACHIEVEMENT DESCRIPTION -->
+
+    <TextView
+        android:id="@+id/textAchievementDescription"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:minHeight="48dp"
+        android:gravity="center"
+        android:lineSpacingExtra="3dp"
+        android:textSize="14sp"
+        android:textColor="@color/text_secondary" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginTop="12dp"
+        android:layout_marginBottom="12dp"
+        android:background="@drawable/bg_section_divider" />
+
+    <!-- ACHIEVEMENT STATUS -->
+
+    <TextView
+        android:id="@+id/textAchievementStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:textSize="15sp"
+        android:textStyle="bold" />
+
+    <!-- ACHIEVEMENT PROGRESS -->
+
+    <ProgressBar
+        android:id="@+id/progressAchievement"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="10dp"
+        android:layout_marginTop="12dp"
+        android:max="100"
+        android:progressTint="@color/primary_gold"
+        android:progressBackgroundTint="@color/surface_light" />
+
+    <!-- UNLOCK DATE -->
+
+    <TextView
+        android:id="@+id/textAchievementDate"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:gravity="center"
+        android:textSize="12sp"
+        android:textColor="@color/text_secondary" />
+
+</LinearLayout>

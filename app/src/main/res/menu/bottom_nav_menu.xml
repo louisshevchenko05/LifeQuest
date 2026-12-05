@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@drawable/ic_home"
+        android:title="Home" />
+
+    <item
+        android:id="@+id/nav_quests"
+        android:icon="@drawable/ic_quests"
+        android:title="Quests" />
+
+    <item
+        android:id="@+id/nav_character"
+        android:icon="@drawable/ic_character"
+        android:title="Character" />
+
+    <item
+        android:id="@+id/nav_adventure"
+        android:icon="@drawable/ic_adventure"
+        android:title="Adventure" />
+
+    <item
+        android:id="@+id/nav_stats"
+        android:icon="@drawable/ic_stats"
+        android:title="Stats" />
+
+</menu>

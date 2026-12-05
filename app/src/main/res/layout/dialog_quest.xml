@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Quest Name"
+            android:textStyle="bold"
+            android:textColor="@color/primary_gold" />
+
+        <EditText
+            android:id="@+id/editQuestTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:hint="e.g. Study Kotlin"
+            android:inputType="textCapSentences"
+            android:maxLength="80"
+            android:singleLine="true"
+            android:textColor="@color/text_primary"
+            android:textColorHint="@color/text_secondary" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Description (optional)"
+            android:textStyle="bold"
+            android:textColor="@color/primary_gold" />
+
+        <EditText
+            android:id="@+id/editQuestDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="70dp"
+            android:gravity="top"
+            android:hint="Additional quest details"
+            android:inputType="textMultiLine|textCapSentences"
+            android:maxLength="300"
+            android:maxLines="4"
+            android:textColor="@color/text_primary"
+            android:textColorHint="@color/text_secondary" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Category"
+            android:textStyle="bold"
+            android:textColor="@color/primary_gold" />
+
+        <Spinner
+            android:id="@+id/spinnerQuestCategory"
+            android:layout_width="match_parent"
+            android:layout_height="48dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Quest Type"
+            android:textStyle="bold"
+            android:textColor="@color/primary_gold" />
+
+        <Spinner
+            android:id="@+id/spinnerQuestType"
+            android:layout_width="match_parent"
+            android:layout_height="48dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Difficulty"
+            android:textStyle="bold"
+            android:textColor="@color/primary_gold" />
+
+        <Spinner
+            android:id="@+id/spinnerQuestDifficulty"
+            android:layout_width="match_parent"
+            android:layout_height="48dp" />
+
+        <TextView
+            android:id="@+id/textQuestRecurrenceInfo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:textSize="12sp"
+            android:textColor="@color/text_secondary" />
+
+        <CheckBox
+            android:id="@+id/checkQuestRandomizable"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Include in Quest Roulette"
+            android:textColor="@color/text_primary"
+            android:buttonTint="@color/primary_gold"
+            android:textSize="14sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="32dp"
+            android:text="Allow LifeQuest to suggest this activity again after completion."
+            android:textSize="12sp"
+            android:textColor="@color/text_secondary" />
+
+        <!-- Deadline -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Deadline (optional)"
+            android:textStyle="bold"
+            android:textColor="@color/primary_gold" />
+
+        <Button
+            android:id="@+id/buttonSelectDeadline"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="@color/surface_light"
+            android:text="Select Deadline"
+            android:textColor="@color/primary_gold" />
+
+        <Button
+            android:id="@+id/buttonClearDeadline"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="@color/surface_light"
+            android:text="Clear Deadline"
+            android:textColor="@color/text_secondary" />
+
+        <!-- Reward Preview -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:padding="16dp"
+            android:orientation="vertical"
+            android:background="@drawable/bg_fantasy_panel">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Quest Rewards"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="@color/primary_gold" />
+
+            <TextView
+                android:id="@+id/textRewardPreview"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:textSize="16sp"
+                android:textColor="@color/xp_purple" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

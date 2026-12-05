@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="14dp"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@drawable/bg_fantasy_panel_premium">
+
+    <!-- GUARDIAN ARTWORK -->
+
+    <TextView
+        android:id="@+id/textBossSymbol"
+        android:layout_width="140dp"
+        android:layout_height="140dp"
+        android:layout_gravity="center_horizontal"
+        android:gravity="center"
+        android:textSize="64sp"
+        android:background="@drawable/bg_hero_portrait" />
+
+    <!-- GUARDIAN NAME -->
+
+    <TextView
+        android:id="@+id/textBossName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:gravity="center"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="@color/primary_gold" />
+
+    <!-- REGION AND REQUIRED LEVEL -->
+
+    <TextView
+        android:id="@+id/textBossRegion"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:gravity="center"
+        android:textSize="14sp"
+        android:textColor="@color/text_secondary" />
+
+    <!-- GUARDIAN STATUS -->
+
+    <TextView
+        android:id="@+id/textBossStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:gravity="center"
+        android:textSize="14sp"
+        android:textStyle="bold" />
+
+    <!-- GUARDIAN DESCRIPTION -->
+
+    <TextView
+        android:id="@+id/textBossDescription"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:gravity="center"
+        android:lineSpacingExtra="4dp"
+        android:textSize="14sp"
+        android:textColor="@color/text_secondary" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="16dp"
+        android:background="@drawable/bg_section_divider" />
+
+    <!-- GUARDIAN STATISTICS -->
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Guardian Statistics"
+        android:textSize="17sp"
+        android:textStyle="bold"
+        android:textColor="@color/primary_gold" />
+
+    <TextView
+        android:id="@+id/textBossStats"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:lineSpacingExtra="6dp"
+        android:textSize="14sp"
+        android:textColor="@color/text_primary" />
+
+    <!-- FIRST VICTORY REWARDS -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:orientation="vertical"
+        android:padding="12dp"
+        android:background="@color/background_dark">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Victory Rewards"
+            android:gravity="center"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/primary_gold" />
+
+        <TextView
+            android:id="@+id/textBossRewards"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:gravity="center"
+            android:lineSpacingExtra="4dp"
+            android:textSize="14sp"
+            android:textColor="@color/primary_gold" />
+
+    </LinearLayout>
+
+    <!-- CHALLENGE GUARDIAN -->
+
+    <Button
+        android:id="@+id/buttonChallengeBoss"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_marginTop="16dp"
+        android:textAllCaps="false"
+        android:textSize="15sp"
+        android:textStyle="bold" />
+
+</LinearLayout>

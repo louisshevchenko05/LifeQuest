@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/inventory_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background_dark"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Header -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/buttonInventoryBack"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:padding="0dp"
+                android:backgroundTint="@color/surface_light"
+                android:text="←"
+                android:textSize="24sp"
+                android:contentDescription="Back"
+                android:textColor="@color/primary_gold" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="12dp"
+                android:text="Equipment &amp; Inventory"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="@color/primary_gold" />
+
+        </LinearLayout>
+
+        <!-- Character overview -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:padding="20dp"
+            android:background="@drawable/bg_fantasy_panel">
+
+            <TextView
+                android:id="@+id/textInventoryHeroSymbol"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:background="@drawable/bg_hero_portrait"
+                android:gravity="center"
+                android:textSize="60sp" />
+
+            <TextView
+                android:id="@+id/textInventoryHeroName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:gravity="center"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="@color/primary_gold" />
+
+            <TextView
+                android:id="@+id/textInventorySummary"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:gravity="center"
+                android:textSize="14sp"
+                android:textColor="@color/text_secondary" />
+
+        </LinearLayout>
+
+        <!-- Equipped items -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Equipment Slots"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="@color/primary_gold" />
+
+        <LinearLayout
+            android:id="@+id/layoutEquipmentSlots"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:orientation="vertical" />
+
+        <Button
+            android:id="@+id/buttonUnequipAll"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="@color/surface_light"
+            android:text="Unequip All"
+            android:textAllCaps="false"
+            android:textColor="@color/primary_gold" />
+
+        <!-- Effective attributes -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:background="@drawable/bg_fantasy_panel">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Effective Attributes"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="@color/primary_gold" />
+
+            <TextView
+                android:id="@+id/textInventoryAttributes"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:lineSpacingExtra="8dp"
+                android:textSize="16sp"
+                android:textColor="@color/text_primary" />
+
+            <TextView
+                android:id="@+id/textInventoryPower"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="@color/success_green" />
+
+        </LinearLayout>
+
+        <!-- Owned items -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Owned Equipment"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="@color/primary_gold" />
+
+        <Spinner
+            android:id="@+id/spinnerInventoryFilter"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="8dp" />
+
+        <TextView
+            android:id="@+id/textInventoryEmpty"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:padding="20dp"
+            android:text="No equipment found."
+            android:textColor="@color/text_secondary"
+            android:visibility="gone" />
+
+        <LinearLayout
+            android:id="@+id/layoutOwnedEquipment"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" />
+
+        <Button
+            android:id="@+id/buttonInventoryShop"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="16dp"
+            android:backgroundTint="@color/primary_gold"
+            android:text="Visit Equipment Shop"
+            android:textAllCaps="false"
+            android:textStyle="bold"
+            android:textColor="@color/background_dark" />
+
+    </LinearLayout>
+
+</ScrollView>

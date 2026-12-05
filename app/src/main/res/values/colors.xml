@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- Main backgrounds -->
+    <color name="background_dark">#151B19</color>
+    <color name="surface_dark">#242F27</color>
+    <color name="surface_light">#344238</color>
+
+    <!-- Fantasy theme -->
+    <color name="primary_gold">#D4AF63</color>
+    <color name="secondary_gold">#95763E</color>
+    <color name="forest_green">#4A6741</color>
+    <color name="border_gold">#74613C</color>
+
+    <!-- Text colours -->
+    <color name="text_primary">#F1E8D2</color>
+    <color name="text_secondary">#A9B6A6</color>
+
+    <!-- RPG attributes -->
+    <color name="xp_purple">#A78BFA</color>
+    <color name="health_red">#C85555</color>
+    <color name="mana_blue">#6495C9</color>
+    <color name="success_green">#85B77B</color>
+
+    <!-- Item rarity -->
+    <color name="rarity_common">#AAAAAA</color>
+    <color name="rarity_uncommon">#65B96E</color>
+    <color name="rarity_rare">#6495ED</color>
+    <color name="rarity_epic">#A875DB</color>
+    <color name="rarity_legendary">#F0B849</color>
+
+    <!-- Character attribute colours -->
+
+    <color name="attribute_strength">#C85555</color>
+    <color name="attribute_knowledge">#6495C9</color>
+    <color name="attribute_discipline">#D4AF63</color>
+    <color name="attribute_endurance">#85B77B</color>
+    <color name="attribute_vitality">#EC9AB5</color>
+    <color name="attribute_creativity">#A78BFA</color>
+
+</resources>

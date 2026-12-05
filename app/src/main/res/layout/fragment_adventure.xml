@@ -1,0 +1,274 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background_dark"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="World of LifeQuest"
+            android:textSize="27sp"
+            android:textStyle="bold"
+            android:textColor="@color/primary_gold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="Complete quests. Grow stronger. Explore the world."
+            android:textSize="14sp"
+            android:textColor="@color/text_secondary" />
+
+        <!-- Adventure overview -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:background="@drawable/bg_fantasy_panel_premium">
+
+            <TextView
+                android:id="@+id/textAdventureHeroLevel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="@color/primary_gold" />
+
+            <TextView
+                android:id="@+id/textAdventureCurrentRegion"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:textColor="@color/text_primary" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="12dp"
+                android:layout_marginBottom="12dp"
+                android:background="@drawable/bg_section_divider" />
+
+            <TextView
+                android:id="@+id/textAdventureUnlockedRegions"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/text_secondary" />
+
+            <TextView
+                android:id="@+id/textAdventureBossProgress"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:textColor="@color/text_primary" />
+
+            <ProgressBar
+                android:id="@+id/progressAdventureBosses"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="match_parent"
+                android:layout_height="12dp"
+                android:layout_marginTop="10dp"
+                android:progressDrawable="@drawable/progress_adventure_premium"
+                android:progressTint="@null"
+                android:progressBackgroundTint="@null" />
+
+        </LinearLayout>
+
+        <!-- Custom World Map -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Adventure Map"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="@color/primary_gold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="Tap a location to explore its details."
+            android:textSize="13sp"
+            android:textColor="@color/text_secondary" />
+
+        <com.example.lifequest.view.AdventureMapView
+            android:id="@+id/adventureMapView"
+            android:layout_width="match_parent"
+            android:layout_height="440dp"
+            android:layout_marginTop="12dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:gravity="center"
+            android:text="✓ Conquered   ★ Unlocked   🔒 Locked"
+            android:textSize="12sp"
+            android:textColor="@color/text_secondary" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Select a Region"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/primary_gold" />
+
+        <Spinner
+            android:id="@+id/spinnerAdventureRegion"
+            android:layout_width="match_parent"
+            android:layout_height="48dp" />
+
+        <!-- Selected region -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:background="@drawable/bg_fantasy_panel_premium">
+
+            <ImageView
+                android:id="@+id/imageRegionArtwork"
+                android:layout_width="match_parent"
+                android:layout_height="180dp"
+                android:layout_marginBottom="16dp"
+                android:scaleType="centerCrop"
+                android:visibility="gone"
+                android:contentDescription="Region landscape" />
+
+            <TextView
+                android:id="@+id/textRegionSymbol"
+                android:layout_width="match_parent"
+                android:layout_height="84dp"
+                android:gravity="center"
+                android:textSize="60sp" />
+
+            <TextView
+                android:id="@+id/textRegionName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:textSize="23sp"
+                android:textStyle="bold"
+                android:textColor="@color/primary_gold" />
+
+            <TextView
+                android:id="@+id/textRegionStatus"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:gravity="center"
+                android:textStyle="bold"
+                android:textSize="14sp" />
+
+            <TextView
+                android:id="@+id/textRegionDescription"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:gravity="center"
+                android:textSize="14sp"
+                android:textColor="@color/text_secondary" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="12dp"
+                android:layout_marginBottom="12dp"
+                android:background="@drawable/bg_section_divider" />
+
+            <TextView
+                android:id="@+id/textRegionRequirements"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:lineSpacingExtra="4dp"
+                android:textColor="@color/text_primary" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/buttonTravelRegion"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/bg_button_gold"
+                android:backgroundTint="@null"
+                android:text="Travel to Region"
+                android:textAllCaps="false"
+                android:textStyle="bold"
+                android:textColor="@color/background_dark"
+                android:enabled="false" />
+
+        </LinearLayout>
+
+        <!-- Region guardian -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Region Guardian"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="@color/primary_gold" />
+
+        <LinearLayout
+            android:id="@+id/layoutRegionBoss"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:orientation="vertical" />
+
+        <!-- Player combat statistics -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="16dp"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:background="@drawable/bg_fantasy_panel_premium">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Your Combat Statistics"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="@color/primary_gold" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/bg_section_divider" />
+
+            <TextView
+                android:id="@+id/textAdventureCombatStats"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:lineSpacingExtra="5dp"
+                android:textSize="14sp"
+                android:textColor="@color/text_secondary" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>
